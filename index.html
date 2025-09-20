@@ -13,11 +13,80 @@
   <style>
     body {
       font-family: 'Segoe UI', sans-serif;
-      background: linear-gradient(135deg, #e0f7fa, #ede7f6);
+      background: white;
       min-height: 100vh;
       display: flex;
       flex-direction: column;
       justify-content: center;
+    }
+       .cta-section {
+      background: linear-gradient(90deg, #0d6efd, #6f42c1);
+      color: #fff;
+      text-align: center;
+      padding: 80px 20px;
+    }
+    .cta-section h2 {
+      font-size: 2.2rem;
+      font-weight: bold;
+      margin-bottom: 20px;
+    }
+    .cta-section p {
+      font-size: 1.1rem;
+      margin-bottom: 30px;
+    }
+    .cta-btn {
+      background: #fff;
+      color: #6f42c1;
+      font-weight: 600;
+      border-radius: 50px;
+      padding: 12px 30px;
+      transition: all 0.3s ease;
+      text-decoration: none;
+      display: inline-block;
+    }
+    .cta-btn:hover {
+      background: #f1f1f1;
+      color: #0d6efd;
+      transform: translateY(-3px);
+      box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    }
+      .feature-card {
+      border: none;
+      border-radius: 15px;
+      padding: 30px 20px;
+      height: 100%;
+      background-color: rgba(245, 245, 245, 0.437);
+      box-shadow: 0 10px 15px rgba(0,0,0,0.05);
+      text-align: center;
+      transition: all 0.3s ease;
+    }
+    .feature-card:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 6px 20px rgba(0,0,0,0.1);
+    }
+    .feature-icon {
+      font-size: 1rem;   /* Bigger icon */
+      border-radius: 15px;
+      padding: 18px;
+      margin-bottom: 20px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      color: #fff;
+    }
+    .icon-blue { background: #0d6efd; }
+    .icon-purple { background: #6f42c1; }
+    .icon-indigo { background: #6610f2; }
+    .icon-orange { background: #fd7e14; }
+    .feature-card h5 {
+      font-weight: 600;
+      margin-bottom: 12px;
+      font-size: 1.2rem;
+    }
+    .feature-card p {
+      font-size: 0.95rem;
+      color: #555;
+      margin: 0;
     }
     header {
       text-align: center;
@@ -121,8 +190,7 @@
       box-shadow: 0 8px 20px rgba(0,0,0,0.15);
     }
     .feature-icon {
-      font-size: 2.5rem;
-      color: #0d6efd;
+  
       margin-bottom: 15px;
     }
     /* Testimonial Cards */
@@ -131,7 +199,7 @@
       border-radius: 15px;
       box-shadow: 0 4px 12px rgba(0,0,0,0.08);
       padding: 25px;
-      background: #fff;
+      background-color: white;
       transition: all 0.3s ease;
     }
     .testimonial-card:hover {
@@ -225,34 +293,58 @@
       <p>✅ Free to use &nbsp; ✅ Privacy focused &nbsp; ✅ 24/7 support</p>
     </div>
   <!-- Features Section -->
-  <section id="features">
-    <div class="container">
-      <h2 class="section-title">Our Features</h2>
-      <div class="row g-4">
-        <div class="col-md-4">
-          <div class="card feature-card p-4">
-            <i class="bi bi-shield-lock feature-icon"></i>
-            <h5>Secure & Reliable</h5>
-            <p>We provide top-notch security to keep your data safe at all times.</p>
+   <span> Feature </span>
+ <section class="py-5">
+  <div class="container">
+    <div class="row g-4">
+      
+      <!-- Card 1 -->
+      <div class="col-md-6 col-lg-3">
+        <div class="feature-card h-100">
+          <div class="feature-icon icon-blue">
+            <i class="bi bi-shield-lock-fill"></i>
           </div>
-        </div>
-        <div class="col-md-4">
-          <div class="card feature-card p-4">
-            <i class="bi bi-lightning-charge feature-icon"></i>
-            <h5>Fast Performance</h5>
-            <p>Optimized for speed to ensure seamless user experience.</p>
-          </div>
-        </div>
-        <div class="col-md-4">
-          <div class="card feature-card p-4">
-            <i class="bi bi-geo-alt feature-icon"></i>
-            <h5>Location Access</h5>
-            <p>Track and access services based on your location with ease.</p>
-          </div>
+          <h5>Smart Safety Scoring</h5>
+          <p>AI analyzes crime data, lighting conditions, crowd density, and more to score route safety in real-time.</p>
         </div>
       </div>
+
+      <!-- Card 2 -->
+      <div class="col-md-6 col-lg-3">
+        <div class="feature-card h-100">
+          <div class="feature-icon icon-purple">
+            <i class="bi bi-geo-alt-fill"></i>
+          </div>
+          <h5>Live Location Sharing</h5>
+          <p>Share your journey with trusted contacts and receive automatic check-ins for peace of mind.</p>
+        </div>
+      </div>
+
+      <!-- Card 3 -->
+      <div class="col-md-6 col-lg-3">
+        <div class="feature-card h-100">
+          <div class="feature-icon icon-indigo">
+            <i class="bi bi-people-fill"></i>
+          </div>
+          <h5>Emergency Network</h5>
+          <p>Instant SOS alerts to emergency contacts and local authorities with one-tap activation.</p>
+        </div>
+      </div>
+
+      <!-- Card 4 -->
+      <div class="col-md-6 col-lg-3">
+        <div class="feature-card h-100">
+          <div class="feature-icon icon-orange">
+            <i class="bi bi-exclamation-triangle-fill"></i>
+          </div>
+          <h5>Community Reporting</h5>
+          <p>Help improve safety for everyone by reporting incidents and unsafe areas anonymously.</p>
+        </div>
+      </div>
+
     </div>
-  </section>
+  </div>
+</section>
 
   <!-- Testimonials Section -->
   <section id="testimonials" class="bg-light">
@@ -308,6 +400,13 @@
           </div>
         </div>
       </div>
+    </div>
+  </section>
+    <section class="cta-section">
+    <div class="container">
+      <h2>Ready to Navigate Safely?</h2>
+      <p>Join thousands of women who trust SafeRoute for their daily journeys. Start your safer navigation experience today.</p>
+      <a href="#" class="cta-btn">Get Started Free →</a>
     </div>
   </section>
   <!-- Footer -->
