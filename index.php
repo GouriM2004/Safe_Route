@@ -293,7 +293,9 @@
       <p>✅ Free to use &nbsp; ✅ Privacy focused &nbsp; ✅ 24/7 support</p>
     </div>
   <!-- Features Section -->
-   <span> Feature </span>
+   <div class="d-flex justify-content-center mb-2 rounded-5 border-black">
+   <span class="border border-dark rounded-5 p-1 px-3 mt-5"> Feature </span>
+   </div>
  <section class="py-5">
   <div class="container">
     <div class="row g-4">
@@ -347,7 +349,11 @@
 </section>
 
   <!-- Testimonials Section -->
+
   <section id="testimonials" class="bg-light">
+         <div class="d-flex justify-content-center mb-5 rounded-5 border-black">
+   <span class="border border-dark rounded-5 p-1 px-3"> Testimonials </span>
+   </div>
     <div class="container">
       <h2 class="section-title">What Our Clients Say</h2>
       <div class="row g-4">
